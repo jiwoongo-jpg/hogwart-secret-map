@@ -9,6 +9,15 @@
   [hogwarts-secret-map.apk](https://github.com/jiwoongo-jpg/hogwart-secret-map/releases/latest/download/hogwarts-secret-map.apk)
 - 릴리스 목록: [Releases](https://github.com/jiwoongo-jpg/hogwart-secret-map/releases)
 
+## 최신 버전 — v5.6 (versionCode 40)
+
+- **동선 깜빡임 제거**: 지도 확대·축소만으로 동선(빨강·초록·파랑) 선이 사라졌다 나타나지 않습니다.
+- **실내·체류 GPS 튐 정리**: 체류 중심을 중앙값으로 잡고, 같은 장소의 갈라진 체류를 이어 붙이며, 체류 주변의 튐 점을 흡수·정리합니다. 같은 시간대에 함께 머문 가족의 체류 중심은 공통 중심으로 맞춥니다.
+- **'머문 곳' 배지 가독성**: 글자를 키우고(12.5sp) 테두리·배경을 진하게, 지도 줌 레벨에 맞춰 배지가 커집니다.
+- **겹친 가족 마커 +N 배지**: 같은 자리(18m 안)의 겹친 마커는 맨 위 마커에 `+N` 배지로 표시하고, 탭하면 가족을 눌러 전환할 수 있습니다.
+
+자세한 변경점은 [Releases](https://github.com/jiwoongo-jpg/hogwart-secret-map/releases)의 릴리스 노트를 참고하세요.
+
 ## 설치 · 업데이트
 
 1. 위 APK 링크를 안드로이드 폰에서 엽니다.
