@@ -6,8 +6,8 @@
 ## 다운로드
 
 - 최신 APK (항상 같은 주소):
-  [hogwarts-secret-map.apk](https://github.com/jiwoongo-jpg/hogwarts-secret-map/releases/latest/download/hogwarts-secret-map.apk)
-- 릴리스 목록: [Releases](https://github.com/jiwoongo-jpg/hogwarts-secret-map/releases)
+  [hogwarts-secret-map.apk](https://github.com/jiwoongo-jpg/hogwart-secret-map/releases/latest/download/hogwarts-secret-map.apk)
+- 릴리스 목록: [Releases](https://github.com/jiwoongo-jpg/hogwart-secret-map/releases)
 
 ## 설치 · 업데이트
 
